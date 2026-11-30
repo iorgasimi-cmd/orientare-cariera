@@ -96,7 +96,7 @@ p { margin: 0 0 14px; }
 /* Butoane: mari, ușor de apăsat, pline cu culoare (nu doar cu margine) */
 .btn {
   font: inherit; font-weight: 600; min-height: 3.1rem; padding: 10px 18px; border-radius: 12px;
-  border: 2px solid var(--principal); background: var(--principal-moale); color: var(--principal); cursor: pointer;
+  border: 2px solid var(--principal); background: var(--suprafata); color: var(--principal); cursor: pointer;
 }
 .btn:hover { filter: brightness(0.97); }
 .btn:focus-visible, textarea:focus-visible, input[type="date"]:focus-visible, input[type="time"]:focus-visible, input[type="text"]:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
