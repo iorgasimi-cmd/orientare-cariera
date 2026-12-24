@@ -106,7 +106,7 @@ p { margin: 0 0 14px; }
 .btn.continua { background: var(--cald); color: var(--cald-text); border-color: var(--cald-contur); }
 .btn.continua:hover { background: var(--cald); filter: brightness(1.05); }
 .btn.salvat { background: var(--cald-moale); border-color: var(--cald-contur); color: var(--text); }
-.btn.pericol { background: var(--eroare-fundal); border-color: var(--eroare-contur); color: var(--eroare-text); }
+.btn.pericol { background: var(--eroare-fundal); border-color: var(--eroare-contur); color: var(--text); }
 .mic-btn { min-height: 2.6rem; padding: 4px 12px; font-size: .9rem; }
 /* „Caietul meu”: galben pal, ca la cartela „Cuvinte de știut” — se vede că e un loc cu notițe. */
 .btn.caiet { background: var(--glosar-fundal); color: var(--glosar-text); border-color: var(--glosar-text); }
