@@ -108,8 +108,8 @@ p { margin: 0 0 14px; }
 .btn.salvat { background: var(--cald-moale); border-color: var(--cald-contur); color: var(--text); }
 .btn.pericol { background: var(--eroare-fundal); border-color: var(--eroare-contur); color: var(--eroare-text); }
 .mic-btn { min-height: 2.6rem; padding: 4px 12px; font-size: .9rem; }
-/* „Caietul meu”: galben mai intens (ca soarele lui Simi), nu pastel — se vede că e un loc cu notițe. */
-.btn.caiet { background: var(--soare); color: var(--glosar-text); border-color: var(--glosar-text); }
+/* „Caietul meu”: galben, nici pastel, nici prea intens — se vede că e un loc cu notițe. */
+.btn.caiet { background: var(--caiet-fundal); color: var(--glosar-text); border-color: var(--glosar-text); }
 .rand { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .rand .btn { flex: 1 1 10rem; }
 
