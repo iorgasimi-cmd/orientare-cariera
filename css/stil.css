@@ -283,8 +283,8 @@ main .btn.semn-inapoi { border-width: 3px; animation: semnal-inapoi 1.2s steps(1
 .carduri .btn { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; min-height: 5.2rem; padding: 5px 3px; text-align: center; font-size: .72rem; line-height: 1.12; border-radius: 14px; }
 .carduri .nr { width: 1.6rem; height: 1.6rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--principal-moale); color: var(--text); font-weight: 700; }
 .carduri .gata .nr { background: var(--principal); color: var(--principal-text); }
-/* Cardul „Continuă aici”: interiorul ușor roșiatic, ca să se vadă clar care e rubrica de acum (la fel ca la „.drum .aici"). */
-.carduri .btn.aici { background: var(--cald-moale); }
+/* Cardul „Continuă aici”: interiorul ușor roșiatic, cu marginea aceeași culoare dar mai intensă. */
+.carduri .btn.aici { background: var(--cald-moale); border-color: var(--cald); }
 .carduri .nume { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 700; }
 .carduri .stare { font-size: .66rem; font-weight: 400; color: var(--text-slab); }
 /* Un singur card pe ecran (pagina „Toate secțiunile”, câte unul; sau cardul „Continuă aici”): mult mai mare. */
