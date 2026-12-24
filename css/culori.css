@@ -43,9 +43,6 @@
   --soare-contur: #B45309;
   --soare-text: #3B2300;
 
-  /* Butonul „Caietul meu”: galben, nici pastel, nici prea intens — la fel în lumină și în întuneric */
-  --caiet-fundal: #FCD34D;
-
   --focus: #1F2937;             /* conturul când navighezi cu tastatura */
   --umbra: rgba(31, 41, 55, .10);
   /* Butonul „Înapoi”: plin cu verde (ca la mașină — înainte roșu, înapoi verde) */
