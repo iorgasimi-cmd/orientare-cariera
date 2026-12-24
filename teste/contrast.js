@@ -34,6 +34,7 @@ const TEXT = [
   ["text-slab", "fundal", 4.5, "text secundar pe fundal"],
   ["text-slab", "suprafata", 4.5, "text secundar pe cartele"],
   ["text-slab", "principal-moale", 4.5, "text secundar pe fundal albastru-verzui"],
+  ["text-slab", "cald-moale", 4.5, "text secundar pe cardul „Continuă aici”"],
   ["principal", "fundal", 4.5, "titluri albastru-verzui pe fundal"],
   ["principal", "suprafata", 4.5, "titluri și butoane secundare pe cartele"],
   ["principal", "principal-moale", 4.5, "titluri pe fundal discret"],
