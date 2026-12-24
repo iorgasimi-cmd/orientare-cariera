@@ -295,3 +295,9 @@ main .btn.semn-inapoi { border-width: 3px; animation: semnal-inapoi 1.2s steps(1
 .carduri.un-cadru .nr { width: 2.4rem; height: 2.4rem; font-size: 1.1rem; }
 .carduri.un-cadru .nume { -webkit-line-clamp: 3; font-size: 1.2rem; }
 .carduri.un-cadru .stare { font-size: .85rem; }
+
+/* Cardul „Continuă aici” în modul întunecat: var(--cald-moale) e gândit maro-închis pentru alte cartele; aici vrem interiorul exact aceeași culoare roz-piersică ca marginea. */
+@media (prefers-color-scheme: dark) {
+  .carduri .btn.aici { background: var(--cald); color: var(--cald-text); }
+  .carduri .btn.aici .stare { color: var(--cald-text); }
+}
