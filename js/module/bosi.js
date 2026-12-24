@@ -1,21 +1,19 @@
-/* Simi, globul prietenos (în cod încă „bosi”, numele vechi; a fost întâi „Faro” și far): un desen mic (SVG, cu culorile din css/culori.css) și o bulă cu text, ca într-o conversație.
+/* Simi, soarele prietenos (în cod încă „bosi”, numele vechi; a fost întâi „Faro” și far, apoi un glob pământesc): un desen mic (SVG, cu culorile din css/culori.css) și o bulă cu text, ca într-o conversație.
    Două fețe: „zambet” (de obicei) și „bucurie” (la felicitări). Fără animații. */
 (function (g) {
   "use strict";
   var C = g.Cariera, S = g.Stocare, esc = C.esc, D = g.DATE.bosi;
 
-  /* Simi: un glob pământesc mic, cu fața pe sferă. */
+  /* Simi: un soare mare și prietenos, cu fața pe mijloc. */
   function desen(fata) {
     var ochi = fata === "bucurie"
-      ? '<path class="b-trasatura" d="M26 34 q2.5 -3.5 5 0 M33 34 q2.5 -3.5 5 0"/>'
-      : '<circle class="b-ochi" cx="28.5" cy="33" r="2.3"/><circle class="b-ochi" cx="35.5" cy="33" r="2.3"/>';
+      ? '<path class="b-trasatura" d="M28 30 q2 -2.6 4 0 M32 30 q2 -2.6 4 0"/>'
+      : '<circle class="b-ochi" cx="29" cy="30" r="1.6"/><circle class="b-ochi" cx="35" cy="30" r="1.6"/>';
     return '<svg class="bosi-desen" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
-      '<circle class="g-glob" cx="32" cy="34" r="23"/>' +
-      '<ellipse class="g-continent" cx="24" cy="24" rx="7" ry="5" transform="rotate(-15 24 24)"/>' +
-      '<ellipse class="g-continent" cx="40" cy="44" rx="7" ry="5" transform="rotate(20 40 44)"/>' +
-      '<path class="g-linie" fill="none" d="M32 11 Q21 34 32 57 M32 11 Q43 34 32 57 M10.83 25 Q32 20 53.17 25 M10.83 43 Q32 48 53.17 43"/>' +
-      ochi + '<path class="b-trasatura" d="' + (fata === "bucurie" ? "M27 38 q5 6 10 0" : "M28 38.5 q4 4 8 0") + '"/>' +
-      '<circle class="b-obraz" cx="25.5" cy="37" r="1.8"/><circle class="b-obraz" cx="38.5" cy="37" r="1.8"/></svg>';
+      '<path class="s-raza" d="M47 32 L57 32 M42.61 42.61 L49.68 49.68 M32 47 L32 57 M21.39 42.61 L14.32 49.68 M17 32 L7 32 M21.39 21.39 L14.32 14.32 M32 17 L32 7 M42.61 21.39 L49.68 14.32"/>' +
+      '<circle class="s-corp" cx="32" cy="32" r="14"/>' +
+      ochi + '<path class="b-trasatura" d="' + (fata === "bucurie" ? "M26.5 34.5 q5.5 5 11 0" : "M27.5 35 q4.5 3.5 9 0") + '"/>' +
+      '<circle class="b-obraz" cx="26" cy="33" r="1.3"/><circle class="b-obraz" cx="38" cy="33" r="1.3"/></svg>';
   }
 
   /* Bosi spune un text. Textul poate avea **îngroșat**. */
