@@ -9,8 +9,9 @@
     var ochi = fata === "bucurie"
       ? '<path class="b-trasatura" d="M28 30 q2 -2.6 4 0 M32 30 q2 -2.6 4 0"/>'
       : '<circle class="b-ochi" cx="29" cy="30" r="1.6"/><circle class="b-ochi" cx="35" cy="30" r="1.6"/>';
+    var raze = "M47 32 L57 32 M42.61 42.61 L49.68 49.68 M32 47 L32 57 M21.39 42.61 L14.32 49.68 M17 32 L7 32 M21.39 21.39 L14.32 14.32 M32 17 L32 7 M42.61 21.39 L49.68 14.32";
     return '<svg class="bosi-desen" viewBox="0 0 64 64" aria-hidden="true" focusable="false">' +
-      '<path class="s-raza" d="M47 32 L57 32 M42.61 42.61 L49.68 49.68 M32 47 L32 57 M21.39 42.61 L14.32 49.68 M17 32 L7 32 M21.39 21.39 L14.32 14.32 M32 17 L32 7 M42.61 21.39 L49.68 14.32"/>' +
+      '<path class="s-raza-contur" d="' + raze + '"/><path class="s-raza" d="' + raze + '"/>' +
       '<circle class="s-corp" cx="32" cy="32" r="14"/>' +
       ochi + '<path class="b-trasatura" d="' + (fata === "bucurie" ? "M26.5 34.5 q5.5 5 11 0" : "M27.5 35 q4.5 3.5 9 0") + '"/>' +
       '<circle class="b-obraz" cx="26" cy="33" r="1.3"/><circle class="b-obraz" cx="38" cy="33" r="1.3"/></svg>';

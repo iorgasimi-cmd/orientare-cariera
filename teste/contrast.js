@@ -44,6 +44,7 @@ const TEXT = [
   ["eroare-text", "suprafata", 4.5, "butonul „Șterge tot” pe cartele"],
   ["verde-text", "verde", 4.5, "text pe butonul „Înapoi” (verde)"],
   ["glosar-text", "glosar-fundal", 4.5, "text pe cartela „Cuvinte de știut”"],
+  ["soare-text", "soare", 4.5, "fața lui Simi pe soare"],
 ];
 const MARGINI = [
   ["contur", "fundal", 3, "margini (bara de progres) pe fundal"],
@@ -59,7 +60,9 @@ const MARGINI = [
   ["verde-contur", "suprafata", 3, "marginea butonului „Înapoi” pe cartele"],
   ["verde-contur", "verde", 1.3, "inelul de semnalizare pe butonul „Înapoi”"],
   ["focus", "fundal", 3, "conturul de focus"],
-  ["focus", "suprafata", 3, "conturul de focus pe cartele"]
+  ["focus", "suprafata", 3, "conturul de focus pe cartele"],
+  ["soare-contur", "fundal", 3, "razele lui Simi pe fundal"],
+  ["soare-contur", "soare", 3, "marginea și razele lui Simi"]
 ];
 
 let esecuri = 0, total = 0;
