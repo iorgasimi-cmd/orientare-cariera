@@ -45,6 +45,7 @@ const TEXT = [
   ["verde-text", "verde", 4.5, "text pe butonul „Înapoi” (verde)"],
   ["glosar-text", "glosar-fundal", 4.5, "text pe cartela „Cuvinte de știut”"],
   ["soare-text", "soare", 4.5, "fața lui Simi pe soare"],
+  ["glosar-text", "soare", 4.5, "text pe butonul „Caietul meu”"],
 ];
 const MARGINI = [
   ["contur", "fundal", 3, "margini (bara de progres) pe fundal"],
